@@ -1,0 +1,8 @@
+# Files in the repo that must not be published on the site.
+.git
+.gitignore
+.assetsignore
+.wrangler
+.DS_Store
+node_modules
+wrangler.jsonc
