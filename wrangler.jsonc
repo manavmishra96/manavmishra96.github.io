@@ -1,0 +1,16 @@
+{
+  // Static site served by Cloudflare Workers static assets (no Worker script).
+  // Cloudflare redeploys on every push to main once the repo is connected
+  // (Workers Builds). Manual deploy: `wrangler deploy` from the repo root.
+  "name": "manavmishra-site",
+  "compatibility_date": "2026-11-01",
+  // Custom domains: wrangler creates the DNS records and certificates.
+  "routes": [
+    { "pattern": "manavmishra.com", "custom_domain": true },
+    { "pattern": "www.manavmishra.com", "custom_domain": true }
+  ],
+  "assets": {
+    // Repo root is the site. Non-site files are excluded in .assetsignore.
+    "directory": "."
+  }
+}
